@@ -1,27 +1,27 @@
-torch==2.10.0
-torchvision==0.25.0
-torchaudio==2.10.0
+torch==2.11.0
+torchvision==0.26.0
+torchaudio==2.11.1
 
 # Distributed Training
 horovod[pytorch]==0.28.1
 mpi4py==4.1.2
 
 # Experiment Tracking
-mlflow==3.18.0
-tensorboard==2.21.0
+mlflow==3.19.0
+tensorboard==2.22.0
 
 # Data Processing
-numpy==2.2.6
-pandas==2.2.3
+numpy==2.6.0
+pandas==3.1.2
 pillow==13.0.0
-opencv-python==5.0.0.93
+opencv-python==5.1.0.95
 
 # Utilities
-pyyaml==6.0.3
-tqdm==4.70.1
+pyyaml==6.0.5
+tqdm==4.70.2
 psutil==7.2.2
 
 # Testing
-pytest==9.1.1
+pytest==9.2.0
 pytest-cov==7.1.0
-pytest-asyncio==1.4.0
+pytest-asyncio==1.5.0
